@@ -1,0 +1,64 @@
+/* 1. LAYOUT & BACKGROUND */
+body {
+    background-color: #f0f0f0; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2.  BARS (Header & Footer) */
+header, footer {
+    background-color: #9c0cb6; /* Solid yellow  header/footer background */
+    color: rgb(228, 240, 3); /* black text for contrast */
+    text-align: center;
+    padding: 15px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* 3. MAIN CONTENT CONTAINER */
+.container {
+    max-width: 800px; /* Limits width to look like a document */
+    margin: 20px auto; /* Centers the content on the screen */
+    flex-grow: 1; /* Ensures footer stays at the bottom */
+}
+
+/* 4. THE WHITE CARDS */
+.card {
+    background-color: turquoise; /* White box background */
+    border-radius: 4px; /* Slightly rounded corners */
+    padding: 30px;
+    margin-bottom: 20px;
+    /* Box-shadow creates the "floating" effect from the image */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd; /* Subtle border for definition */
+}
+
+/* 5. IMAGE & TEXT ELEMENTS */
+kalam.jpg {
+    width: 50px; /* Adjust size to match the image ratio */
+    height: auto;
+    border: 1px solid #da8a8a; /* Black border around the photo */
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #070707;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+p, li {
+    color: #444;
+    line-height: 1.6; /* Adds breathing room between lines of text */
+}
+
+ul {
+    padding-left: 20px; /* Indents the bullet points */
+}
